@@ -1,0 +1,15 @@
+Q.Given an integer n representing a year, find if the given year is a leap year.
+
+A year is a leap year if "any one of " the following conditions are satisfied: 
+
+The year is multiple of 400.
+The year is a multiple of 4 and not a multiple of 100.
+
+CODE
+n = int(input())
+
+if ( n % 4 == 0 and  n % 100 != 0):
+    print ('true')
+else:
+    print ('false')
+    
